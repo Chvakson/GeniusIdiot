@@ -1,14 +1,21 @@
 # GeniusIdiot
 
-Игра-тест «Гений / идиот»: отвечаешь на вопросы, по числу верных ответов получаешь «диагноз».
+Игра-тест «Гений / идиот»: отвечаешь на вопросы → получаешь «диагноз» по числу верных ответов.
 
-Два клиента и общая библиотека:
+<!-- ![GeniusIdiot](docs/screenshot.png) -->
+
+> 📷 **Скриншоты:** картинок в репо нет. Имеет смысл положить:
+> - `docs/console.png` — меню консоли  
+> - `docs/winforms.png` — окно теста (с таймером 10 сек)  
+> и раскомментировать/добавить `![](...)` здесь.
+
+## Состав
 
 | Проект | Назначение |
 | --- | --- |
-| `GeniyIdiotCommon` | Вопросы, пользователи, результаты, диагнозы, файловое хранилище |
-| `GeniyIdiotConsoleApp` | Консольное меню: тест, добавить/удалить вопрос, таблица результатов |
-| `GeniyIdiotWinFormsApp` | WinForms UI; на ответ даётся **10 секунд** |
+| `GeniyIdiotCommon` | Вопросы, пользователи, результаты, диагнозы, файлы |
+| `GeniyIdiotConsoleApp` | Консольное меню: тест, CRUD вопросов, таблица результатов |
+| `GeniyIdiotWinFormsApp` | WinForms UI; на ответ **10 секунд** |
 
 ## Стек
 
@@ -17,13 +24,13 @@
 
 ## Запуск
 
-Консоль (кроссплатформенно):
+Консоль:
 
 ```bash
 dotnet run --project GeniyIdiotConsoleApp/GeniusIdiotConsoleApp.csproj
 ```
 
-WinForms (только Windows):
+WinForms (Windows):
 
 ```bash
 dotnet run --project GeniyIdiotWinFormsApp/GeniyIdiotWinFormsApp.csproj
